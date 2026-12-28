@@ -4,6 +4,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.shukaplanet%2Fshuka--price-purple.svg)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.shukaplanet/shuka-price)
 [![Glama](https://glama.ai/mcp/connectors/com.shukaplanet/shuka-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.shukaplanet/shuka-price)
 ![npm: publishing](https://img.shields.io/badge/npm-publishing-lightgrey.svg)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xwdeshenghuo-shuka-price-e6e3db3b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xwdeshenghuo-shuka-price-e6e3db3b)
+
 
 **在你的 AI 助手里直接查 ChatGPT Plus / Claude Pro / Gemini 等 AI 订阅的中文市场价**：自营价与市场样本分开标注来源与核价日期，中立对比，不置顶、不加权。数据来自[数卡星球比价站](https://shukaplanet.com/?utm_source=github&utm_medium=readme&utm_campaign=shuka-price)，零依赖，Node ≥ 18。
 
