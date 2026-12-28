@@ -1,0 +1,45 @@
+{
+  "author": "数卡星球",
+  "bin": {
+    "shuka-price": "bin/shuka-price.js"
+  },
+  "description": "AI 订阅查价 MCP server + CLI：ChatGPT Plus / Claude Pro / Gemini 等自营价与市场样本中立对比，带来源与核价日期（数卡星球 shukaplanet.com 数据）",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "data",
+    "README.md"
+  ],
+  "homepage": "https://github.com/xwdeshenghuo/shuka-price#readme",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "chatgpt-plus",
+    "claude",
+    "gemini",
+    "ai-subscription",
+    "price-compare"
+  ],
+  "license": "MIT",
+  "main": "lib/mcp.js",
+  "mcpName": "io.github.xwdeshenghuo/shuka-price",
+  "name": "shuka-price",
+  "scripts": {
+    "start": "node bin/shuka-price.js serve",
+    "test": "node test/smoke.js && node test/utm.js"
+  },
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xwdeshenghuo/shuka-price.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xwdeshenghuo/shuka-price/issues"
+  }
+}

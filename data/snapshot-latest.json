@@ -1,0 +1,310 @@
+{
+ "schema": "https://shukaplanet.com/api/price-radar-schema.json",
+ "source": "数卡星球 shukaplanet.com",
+ "generated_at": "2026-12-28",
+ "data_boundary": "市场报价来自当日严选样本，交付与质保依据商家标注，未逐项核实。自营价格按清单逐项记录，其他市场价带为历史参考。库存及条款请向原商家核对。本站与各厂商无隶属关系。",
+ "own_shop": {
+  "name": "数卡星球(16688店)",
+  "url": "https://www.16688.com.cn/shop/S833876",
+  "updated": "2026-12-28",
+  "products": [
+   {
+    "name": "ChatGPT Plus",
+    "note": "本人账号直充，30 天订阅保障",
+    "price": 128,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G36650209",
+    "updated": "2026-12-28",
+    "requirement": "需使用个人免费账号，无有效订阅或自动续费，且没有零元、试用或异常低价开通记录。",
+    "fulfillment": "自动发货 · 自助充值",
+    "warranty_label": "30天",
+    "coverage": "开通后 30 天内保障订阅；账号封号、违规等情形不在保障内。具体处理方式以下单页商品说明为准。",
+    "limits": "具体适用条件、退款与开票规则以下单页商品说明为准，下单前请逐项核对。",
+    "stock_label": "库存很多",
+    "highlights": [
+     "充到自己的账号，不是成品号、不是共享号",
+     "自动发货，下单后按商品页说明自助完成充值，不用等人工",
+     "质保 30 天，账号封号、违规等情形除外"
+    ]
+   },
+   {
+    "name": "Gemini Google AI Pro",
+    "note": "iOS 渠道，30 天订阅保障",
+    "price": 117,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G83576458",
+    "updated": "2026-12-26",
+    "requirement": "需使用当前没有订阅的 Google 账号。",
+    "fulfillment": "自动发货 · iOS 渠道",
+    "warranty_label": "30天",
+    "coverage": "保障订阅 30 天。因账号已有订阅导致未到账、账号封禁均不在保障范围内。",
+    "limits": "商品页未列明补开或退款方式，请在订单中核对处理规则。",
+    "stock_label": "库存很多"
+   },
+   {
+    "name": "YouTube Premium",
+    "note": "人工充值，涉及账号密码",
+    "price": 85,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G92610770",
+    "updated": "2026-12-26",
+    "requirement": "商品说明要求提供账号密码。请勿分享密码或验证码，建议使用官方渠道。",
+    "fulfillment": "人工充值",
+    "warranty_label": "1个月",
+    "coverage": "店铺标注质保一个月，未说明具体赔付范围及到账时间。",
+    "limits": "请在 YouTube 会员管理页核对订阅账号、套餐及到期日。",
+    "stock_label": "以商品页为准",
+    "credentials_required": true
+   },
+   {
+    "name": "三合一Premium半价",
+    "note": "含Grok Bot+Cursor+X，限有半价资格的免费账号，不可叠加",
+    "price": 132,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G49405026",
+    "updated": "2026-12-23",
+    "requirement": "需有半价资格并处于 Free 状态。Cursor 与 Grok 共享额度，不含独立 Cursor Pro 订阅。",
+    "fulfillment": "人工发货 · 自助兑换",
+    "warranty_label": "订阅期内",
+    "coverage": "异常掉订时，提供订单号、充值时间和订阅状态截图，店铺核实后处理。",
+    "limits": "正常到期、封号、额度及账号资格问题不在保障范围内。",
+    "stock_label": "以商品页为准",
+    "highlights": [
+     "美区卡付渠道，卡密自助充值，充到自己的账号",
+     "包含 Grok Bot、Cursor 和 X 三项权益",
+     "是订阅充值服务，不是成品账号，不含账号注册"
+    ]
+   },
+   {
+    "name": "Codex 250额度",
+    "note": "个人额度包，限正价付费会员",
+    "price": 84.38,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G19654044",
+    "updated": "2026-12-23",
+    "requirement": "限埃及、菲律宾、智利、美国的正价付费会员。免费账号不可用，额度不能用于 API。",
+    "fulfillment": "自动充值",
+    "warranty_label": "未注明",
+    "coverage": "店铺未注明固定质保天数。账号封禁不在保障范围内。",
+    "limits": "仅增加个人使用额度，不含会员订阅。",
+    "stock_label": "库存低",
+    "highlights": [
+     "24 小时全自动充值，充到个人账号的 Codex 额度点数",
+     "5 小时或周限额用完后，自动切换使用点数",
+     "支持埃及、菲律宾、智利、美国的正价付费会员账号"
+    ]
+   },
+   {
+    "name": "Grok Plus CDK",
+    "note": "美区半价资格专用，不含 Bot",
+    "price": 63.75,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G81283801",
+    "updated": "2026-12-26",
+    "requirement": "需有美区半价资格，且无有效会员。该档不含 Bot。",
+    "fulfillment": "自动发码 · 自助兑换",
+    "warranty_label": "30天",
+    "coverage": "保障 30 天内订阅提前失效，账号封禁不在保障范围内。",
+    "limits": "商品页未明确补开或退款方式，请在订单中核对处理规则。",
+    "stock_label": "库存很多",
+    "highlights": [
+     "卡付充值，带官方账单，可在「设置 → 账单」查看",
+     "30 天质保掉订阅"
+    ]
+   },
+   {
+    "name": "Claude Pro",
+    "note": "本人账号，需通过身份验证",
+    "price": 153.36,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G78356231",
+    "updated": "2026-12-26",
+    "requirement": "使用本人账号，需已通过身份验证（KYC）。",
+    "fulfillment": "自动发卡 · 自助兑换",
+    "warranty_label": "掉订保障",
+    "coverage": "掉订优先补订。无法补订时，按剩余天数扣除 25% 手续费后退款，不含平台支付手续费。封号不保。",
+    "limits": "未注明固定保障天数。另行申请官方原路退款时，店铺收到退款后扣除 25% 再转退。",
+    "usage_note": "充值成功后先在 Claude 网页版（claude.ai）正常聊天使用几天，再用 Claude Code（包括 Claude 桌面版和手机 app）。店铺说明：刚充值就使用 Claude Code 或桌面版会被官方风控封号，封号不在质保范围。",
+    "stock_label": "库存很多",
+    "highlights": [
+     "纯正官方订阅充值兑换，非违规低价号，无需提供账号密码",
+     "24 小时自动化兑换系统，订单详情页即可实时获取",
+     "订阅权益完整，非共享、非镜像",
+     "支持质保掉订阅，质保期内可补订阅或按天售后"
+    ]
+   },
+   {
+    "name": "Grok Premium CDK",
+    "note": "美区兑换码，不可叠加已有会员",
+    "price": 219,
+    "stock": null,
+    "url": "https://www.16688.com.cn/goods/G44681835",
+    "updated": "2026-12-26",
+    "requirement": "适用于美区账号，不可覆盖已有会员。",
+    "fulfillment": "自动发码 · 自助兑换",
+    "warranty_label": "30天",
+    "coverage": "保障 30 天内订阅提前失效，账号封禁不在保障范围内。",
+    "limits": "商品页未明确补开或退款方式，请在订单中核对处理规则。",
+    "stock_label": "库存很多",
+    "highlights": [
+     "卡付充值，带官方账单，可在「设置 → 账单」查看",
+     "30 天质保掉订阅"
+    ]
+   }
+  ]
+ },
+ "chatgpt_plus_market": {
+  "direct_warranty_count": 11,
+  "direct_warranty_median_cny": 123.0,
+  "direct_warranty_range_cny": [
+   107.0,
+   155.0
+  ],
+  "date": "2026-12-28"
+ },
+ "products": [
+  {
+   "slug": "chatgpt-plus",
+   "name": "ChatGPT Plus",
+   "platform": "chatgpt",
+   "official_anchor": "官方 $20/月",
+   "market": "直充带质保 11 条，中位价 ¥123，区间 ¥107–155",
+   "own_price_cny": 128,
+   "standard_answer": "本人账号直充，30 天订阅保障。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/chatgpt-plus/",
+   "markdown": "https://shukaplanet.com/products/chatgpt-plus.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "chatgpt-go",
+   "name": "ChatGPT Go",
+   "platform": "chatgpt",
+   "official_anchor": "官方按地区定价（低价档）",
+   "market": "自营商品仅限埃及区个人免费账号",
+   "own_price_cny": null,
+   "standard_answer": "暂无自营报价，适用条件以官方页面为准。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/chatgpt-go/",
+   "markdown": "https://shukaplanet.com/products/chatgpt-go.md",
+   "authorization": "暂无自营商品",
+   "verification": "待核实"
+  },
+  {
+   "slug": "gemini-pro",
+   "name": "Gemini Google AI Pro",
+   "platform": "gemini",
+   "official_anchor": "官方 $19.99/月",
+   "market": "渠道价波动大，以下单页为准",
+   "own_price_cny": 117,
+   "standard_answer": "iOS 渠道，30 天订阅保障。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/gemini-pro/",
+   "markdown": "https://shukaplanet.com/products/gemini-pro.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "youtube-premium",
+   "name": "YouTube Premium",
+   "platform": "gemini",
+   "official_anchor": "官方美区 $13.99/月（各区不同）",
+   "market": "各区价差大，低价多为地区档",
+   "own_price_cny": 85,
+   "standard_answer": "人工充值，涉及账号密码。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/youtube-premium/",
+   "markdown": "https://shukaplanet.com/products/youtube-premium.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "claude-pro",
+   "name": "Claude Pro",
+   "platform": "claude",
+   "official_anchor": "官方 $20/月",
+   "market": "市场 ¥145–204，中位约 ¥159–164（2026-12-13核查）",
+   "own_price_cny": 153.36,
+   "standard_answer": "本人账号，需通过身份验证。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/claude-pro/",
+   "markdown": "https://shukaplanet.com/products/claude-pro.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "grok-plus",
+   "name": "Grok Plus",
+   "platform": "grok",
+   "official_anchor": "官方档位按地区/资格定价",
+   "market": "市场 ¥51–86，质保30天档 ¥51 起（2026-12-13核查）",
+   "own_price_cny": 63.75,
+   "standard_answer": "美区半价资格专用，不含 Bot。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/grok-plus/",
+   "markdown": "https://shukaplanet.com/products/grok-plus.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "grok-premium",
+   "name": "Grok Premium",
+   "platform": "grok",
+   "official_anchor": "官方 SuperGrok $30/月",
+   "market": "市场 ¥125–289，中位约 ¥175–240（2026-12-13核查）",
+   "own_price_cny": 219,
+   "standard_answer": "美区兑换码，不可叠加已有会员。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/grok-premium/",
+   "markdown": "https://shukaplanet.com/products/grok-premium.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "codex-credits",
+   "name": "Codex 250额度",
+   "platform": "chatgpt",
+   "official_anchor": "按额度计费，无月费参考价",
+   "market": "市场 ¥70–98（2026-12-13核查）",
+   "own_price_cny": 84.38,
+   "standard_answer": "个人额度包，限正价付费会员。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/codex-credits/",
+   "markdown": "https://shukaplanet.com/products/codex-credits.md",
+   "authorization": "数卡星球独立提供服务，厂商授权未核实",
+   "verification": "站内台账"
+  },
+  {
+   "slug": "cursor-pro",
+   "name": "Cursor Pro",
+   "platform": "chatgpt",
+   "official_anchor": "官方 $20/月",
+   "market": "市场 ¥90–120 档多为积分API形态（2026-12-13核查）",
+   "own_price_cny": null,
+   "standard_answer": "暂无自营报价，适用条件以官方页面为准。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/cursor-pro/",
+   "markdown": "https://shukaplanet.com/products/cursor-pro.md",
+   "authorization": "暂无自营商品",
+   "verification": "待核实"
+  },
+  {
+   "slug": "perplexity-pro",
+   "name": "Perplexity Pro",
+   "platform": "gemini",
+   "official_anchor": "官方 $20/月",
+   "market": "主流零售约 ¥36–56（2026-12-13全网核查）",
+   "own_price_cny": null,
+   "standard_answer": "暂无自营报价，适用条件以官方页面为准。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/perplexity-pro/",
+   "markdown": "https://shukaplanet.com/products/perplexity-pro.md",
+   "authorization": "暂无自营商品",
+   "verification": "待核实"
+  },
+  {
+   "slug": "midjourney",
+   "name": "Midjourney",
+   "platform": "gemini",
+   "official_anchor": "官方 Basic $10/月、Standard $30/月",
+   "market": "Basic市场 ¥80–139，Standard ¥210–329（2026-12-13核查）",
+   "own_price_cny": null,
+   "standard_answer": "暂无自营报价，适用条件以官方页面为准。价格及库存以下单时为准。",
+   "url": "https://shukaplanet.com/products/midjourney/",
+   "markdown": "https://shukaplanet.com/products/midjourney.md",
+   "authorization": "暂无自营商品",
+   "verification": "待核实"
+  }
+ ]
+}

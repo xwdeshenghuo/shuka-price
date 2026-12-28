@@ -1,0 +1,1 @@
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"AI 订阅查价：Plus/Claude/Gemini 自营价与市场样本中立对比，带来源与核价日期","name":"io.github.xwdeshenghuo/shuka-price","packages":[{"identifier":"shuka-price","registryType":"npm","transport":{"type":"stdio"},"version":"0.1.0"}],"version":"0.1.0"}
