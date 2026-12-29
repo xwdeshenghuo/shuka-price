@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Shuka Price API",
+    "description": "Public ChatGPT Plus subscription price comparison feed operated by Shuka Planet (数卡星球), which also sells subscriptions; own listing disclosed in feed. No auth required.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "ChatGPT Plus prices (JSON)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://shukaplanet.com/api/prices.json?utm_source=postman",
+          "protocol": "https",
+          "host": [
+            "shukaplanet",
+            "com"
+          ],
+          "path": [
+            "api",
+            "prices.json"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "postman"
+            }
+          ]
+        },
+        "description": "All recorded public listings with shop, price CNY, delivery, warranty, stock and URL."
+      }
+    },
+    {
+      "name": "MCP endpoint (tools/list)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"method\": \"tools/list\"}"
+        },
+        "url": {
+          "raw": "https://shukaplanet.com/mcp",
+          "protocol": "https",
+          "host": [
+            "shukaplanet",
+            "com"
+          ],
+          "path": [
+            "mcp"
+          ]
+        },
+        "description": "Model Context Protocol endpoint for price queries."
+      }
+    }
+  ]
+}
