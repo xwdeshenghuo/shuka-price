@@ -1,0 +1,18 @@
+identity:
+  author: xwdeshenghuo
+  name: shuka_price
+  label:
+    en_US: Shuka Price
+    zh_Hans: 数卡星球查价
+  description:
+    en_US: Public ChatGPT Plus subscription price comparison in CNY. No credentials required.
+    zh_Hans: ChatGPT Plus 订阅公开报价对比（人民币），无需凭证。
+  icon: icon.svg
+  tags:
+    - search
+credentials_for_provider: {}
+tools:
+  - tools/query_prices.yaml
+extra:
+  python:
+    source: provider/shuka_price.py

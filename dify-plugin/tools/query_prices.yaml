@@ -1,0 +1,49 @@
+identity:
+  name: query_prices
+  author: xwdeshenghuo
+  label:
+    en_US: Query Subscription Prices
+    zh_Hans: 查询订阅价格
+description:
+  human:
+    en_US: Query current public ChatGPT Plus listing prices in CNY, optionally filtered by delivery mode or maximum price. Results include shop, price, delivery, warranty and listing URL. The operator's own listing is disclosed.
+    zh_Hans: 查询当前 ChatGPT Plus 公开报价（人民币），可按交付方式或最高价过滤，含店铺、价格、交付、质保与链接，自营报价明示。
+  llm: Query current public ChatGPT Plus subscription listing prices in CNY from shukaplanet.com. Use when the user asks how much ChatGPT Plus costs, wants the cheapest listing, or compares warranty and delivery modes. Prices are public listings recorded by the operator and must be confirmed on the listing page before purchase.
+parameters:
+  - name: max_price
+    type: number
+    required: false
+    label:
+      en_US: Maximum price (CNY)
+      zh_Hans: 最高价（元）
+    human_description:
+      en_US: Only return listings at or below this price in CNY. Leave empty for all.
+      zh_Hans: 只返回不超过该人民币价格的报价，留空为全部。
+    llm_description: Maximum listing price in CNY. Omit for no limit.
+    form: llm
+  - name: mode
+    type: string
+    required: false
+    label:
+      en_US: Delivery mode keyword
+      zh_Hans: 交付方式关键词
+    human_description:
+      en_US: Filter by delivery mode text, for example direct top-up or card key. Leave empty for all.
+      zh_Hans: 按交付方式文本过滤，如直充、卡密，留空为全部。
+    llm_description: Optional delivery-mode keyword filter matched against listing mode and delivery fields.
+    form: llm
+  - name: limit
+    type: number
+    required: false
+    default: 10
+    label:
+      en_US: Result limit
+      zh_Hans: 返回条数
+    human_description:
+      en_US: Maximum number of listings to return (1-50).
+      zh_Hans: 最多返回条数（1-50）。
+    llm_description: Maximum number of listings to return, between 1 and 50.
+    form: llm
+extra:
+  python:
+    source: tools/query_prices.py
