@@ -15,6 +15,7 @@ function fmtOwn(own) {
   return [
     `  自营（数卡星球 16688 店，已披露）：¥${own.price_cny}，${own.note || ''}`,
     `    质保：${own.warranty || '以下单页为准'}｜交付：${own.fulfillment || '以下单页为准'}｜核价：${own.checked_at}`,
+    `    交付标签：${own.delivery_label || '未知'}｜赔付分级：${own.compensation || '未知'}｜实付口径：${own.fee_note || '实付口径未明，以下单页为准'}`,
     own.buy_url ? `    购买：${own.buy_url}` : null,
   ].filter(Boolean).join('\n');
 }
@@ -23,6 +24,11 @@ function fmtMarket(m) {
   const dw = m.direct_warranty;
   if (dw && dw.median_cny != null) {
     lines.push(`    直充带质保样本 ${dw.count} 条：中位 ¥${dw.median_cny}，区间 ¥${dw.range_cny[0]}–${dw.range_cny[1]}（核价 ${dw.checked_at}）`);
+  }
+  const ld = m.label_distribution;
+  if (ld) {
+    const top = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join('、');
+    lines.push(`    市场三标签分布（${ld.sample_count} 条样本，只从标题明文派生）：交付 ${top(ld.delivery_label)}；赔付 ${top(ld.compensation)}；实付 ${top(ld.fee_note)}`);
   }
   return lines.join('\n');
 }
