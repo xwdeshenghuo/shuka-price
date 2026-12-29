@@ -139,3 +139,9 @@ ChatGPT Plus 直充带质保样本 11 条：中位 ¥123，区间 ¥107–155（
 - 开发者页（MCP 接入说明）：https://shukaplanet.com/developers/mcp/?utm_source=github&utm_medium=readme&utm_campaign=shuka-price
 - MCP Registry：https://registry.modelcontextprotocol.io/v0.1/servers?search=com.shukaplanet/shuka-price
 - Glama：https://glama.ai/mcp/connectors/com.shukaplanet/shuka-price
+
+## 推广者联盟试点
+
+数卡星球自营 ChatGPT Plus 本人账号直充 ¥128/月、质保 30 天。现招募推广者试点：零费用、零囤货，推广者专属优惠券买家券后 ¥123，推广每单佣金 ¥8，满 ¥20 每周结算；试点佣金总上限 ¥500，一人一券。个人卖家，开不出增值税发票；佣金以实际成交为准，不承诺收入。
+
+申请：发邮件至 qiangengshen@gmail.com，写明你的渠道（社群/教程仓/网站等）。详情：https://shukaplanet.com/guide/promoter-alliance/
