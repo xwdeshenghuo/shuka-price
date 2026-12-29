@@ -1,0 +1,19 @@
+{
+  "name": "shuka-price",
+  "description": "Compare ChatGPT Plus, Claude Pro and Gemini subscription prices across sellers with sourced listings and verification dates. Free read-only MCP endpoint, no API key. Disclosure: maintainer also sells own ChatGPT Plus top-up CNY128/month 30-day warranty, pure price order no pinning, individual seller no VAT invoices.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Shuka Planet"
+  },
+  "homepage": "https://shukaplanet.com",
+  "repository": "https://github.com/xwdeshenghuo/shuka-price",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "pricing",
+    "chatgpt-plus",
+    "claude",
+    "gemini",
+    "subscription"
+  ]
+}
