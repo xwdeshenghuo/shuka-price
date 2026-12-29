@@ -1,5 +1,7 @@
 # shuka-price — AI 订阅查价 MCP server + CLI
 
+[![ChatGPT Plus 代充行情](https://shukaplanet.com/badge/plus.svg)](https://shukaplanet.com/embed/?utm_source=badge&utm_medium=github-readme&ref=shuka-price)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.shukaplanet%2Fshuka--price-purple.svg)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.shukaplanet/shuka-price)
 [![Glama](https://glama.ai/mcp/connectors/com.shukaplanet/shuka-price/badges/score.svg)](https://glama.ai/mcp/connectors/com.shukaplanet/shuka-price)
